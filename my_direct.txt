@@ -12,10 +12,5 @@
 +.openwrt.ccwu.cc
 +.94nb.qzz.io
 +.dxm.qzz.io
-+.kasile.xyz
-+.kunkun.indevs.in
-+.shuai.indevs.in
-+.wrt.indevs.in
-+.xdm.indevs.in
 +.zhifu023.xyz
 
